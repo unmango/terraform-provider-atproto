@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.3](https://github.com/unmango/terraform-provider-atproto/compare/v0.1.2...v0.1.3) (2026-12-11)
+
+
+### Continuous Integration
+
+* join CI through flakeModules.ci ([#23](https://github.com/unmango/terraform-provider-atproto/issues/23)) ([747da67](https://github.com/unmango/terraform-provider-atproto/commit/747da6780595d75f54f5ad5e264734de73db661d))
+
 ## [0.1.2](https://github.com/unmango/terraform-provider-atproto/compare/v0.1.1...v0.1.2) (2026-11-07)
 
 
